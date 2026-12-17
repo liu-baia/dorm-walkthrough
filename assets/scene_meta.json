@@ -1,0 +1,830 @@
+{
+  "version": "V8.2",
+  "lightmapMaxRange": 8.0,
+  "spawn": {
+    "x": 0.02,
+    "y": 0.45,
+    "z": 1.5,
+    "yaw": 0.0,
+    "pitch": -0.1
+  },
+  "cam01": {
+    "x": 0.03,
+    "y": 0.452,
+    "z": 1.498,
+    "yaw": 0.0155,
+    "pitch": -0.1698,
+    "fov": 59.96
+  },
+  "eyeHeight": 1.5,
+  "playerRadius": 0.15,
+  "roomBounds": {
+    "minX": -1.56,
+    "maxX": 1.56,
+    "minY": 0.06,
+    "maxY": 7.75
+  },
+  "staticBoxes": [
+    [
+      -0.9,
+      -0.26,
+      1.49,
+      2.06,
+      0.0,
+      1.35,
+      "chair_1"
+    ],
+    [
+      -0.91,
+      -0.28,
+      4.03,
+      4.65,
+      0.0,
+      1.35,
+      "chair_2"
+    ],
+    [
+      0.37,
+      0.94,
+      1.51,
+      2.05,
+      0.0,
+      1.35,
+      "chair_3"
+    ],
+    [
+      0.22,
+      0.93,
+      3.98,
+      4.75,
+      0.0,
+      1.35,
+      "chair_4"
+    ],
+    [
+      0.31,
+      0.66,
+      5.4,
+      5.86,
+      0.0,
+      1.65,
+      "dispenser"
+    ],
+    [
+      -1.64,
+      -0.63,
+      0.02,
+      0.85,
+      0.0,
+      2.05,
+      "wardrobe_left"
+    ],
+    [
+      0.63,
+      1.64,
+      0.02,
+      0.85,
+      0.0,
+      2.05,
+      "wardrobe_right"
+    ],
+    [
+      -1.64,
+      -0.65,
+      0.85,
+      2.9,
+      0.0,
+      1.68,
+      "desk_bed_1"
+    ],
+    [
+      -1.64,
+      -0.65,
+      3.44,
+      5.49,
+      0.0,
+      1.68,
+      "desk_bed_2"
+    ],
+    [
+      0.65,
+      1.64,
+      0.85,
+      2.9,
+      0.0,
+      1.68,
+      "desk_bed_3"
+    ],
+    [
+      0.65,
+      1.64,
+      3.44,
+      5.49,
+      0.0,
+      1.68,
+      "desk_bed_4"
+    ],
+    [
+      -1.64,
+      -0.82,
+      5.95,
+      7.8,
+      0.0,
+      1.65,
+      "vanity_left"
+    ],
+    [
+      -1.64,
+      -0.58,
+      5.84,
+      5.96,
+      0.0,
+      2.4,
+      "balcony_fixed_glass"
+    ],
+    [
+      0.12,
+      1.64,
+      5.84,
+      6.08,
+      0.0,
+      2.6,
+      "wc_front_wall"
+    ],
+    [
+      0.36,
+      1.64,
+      6.9,
+      7.06,
+      0.0,
+      2.6,
+      "wc_shower_div"
+    ],
+    [
+      0.3,
+      0.46,
+      6.84,
+      7.12,
+      0.0,
+      2.6,
+      "wc_pillar_mid"
+    ]
+  ],
+  "doors": [
+    {
+      "id": 0,
+      "nodeName": "宿舍 · 入户门",
+      "label": "宿舍大门",
+      "axis": "Z",
+      "closedVal": 0.0,
+      "openVal": 88.0,
+      "mode": "manual",
+      "initOpen": 0.0,
+      "pivot": [
+        -0.457,
+        0.031,
+        0.0
+      ],
+      "bboxMin": [
+        -0.4495,
+        -0.1313,
+        0.006
+      ],
+      "bboxMax": [
+        0.4495,
+        0.11,
+        2.19
+      ],
+      "stepBack": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "id": 1,
+      "nodeName": "卫生间 · 内开门",
+      "label": "卫生间门",
+      "axis": "Z",
+      "closedVal": 90.0,
+      "openVal": 2.5,
+      "mode": "manual",
+      "initOpen": 0.0,
+      "pivot": [
+        0.39,
+        6.062,
+        0.018
+      ],
+      "bboxMin": [
+        0.278,
+        6.0539,
+        0.0
+      ],
+      "bboxMax": [
+        0.452,
+        6.867,
+        2.151
+      ],
+      "stepBack": [
+        -1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 2,
+      "nodeName": "淋浴间 · 内开门",
+      "label": "淋浴门",
+      "axis": "Z",
+      "closedVal": 90.0,
+      "openVal": 2.5,
+      "mode": "manual",
+      "initOpen": 1.0,
+      "pivot": [
+        0.39,
+        7.088,
+        0.018
+      ],
+      "bboxMin": [
+        0.278,
+        7.0799,
+        0.0
+      ],
+      "bboxMax": [
+        0.452,
+        7.763,
+        2.151
+      ],
+      "stepBack": [
+        -1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 3,
+      "nodeName": "阳台玻璃门 · 滑轨",
+      "label": "阳台推拉门",
+      "axis": "TX",
+      "closedVal": 0.0,
+      "openVal": -0.897,
+      "mode": "auto",
+      "initOpen": 0.0,
+      "pivot": [
+        0.0,
+        5.906,
+        0.054
+      ],
+      "bboxMin": [
+        -0.699,
+        5.876,
+        0.0515
+      ],
+      "bboxMax": [
+        0.256,
+        5.936,
+        2.278
+      ],
+      "stepBack": null
+    },
+    {
+      "id": 4,
+      "nodeName": "盥洗台 · 镜门",
+      "label": "镜柜门",
+      "axis": "Z",
+      "closedVal": 0.0,
+      "openVal": -102.0,
+      "mode": "manual",
+      "initOpen": 0.0,
+      "pivot": [
+        -1.442,
+        6.214,
+        1.482
+      ],
+      "bboxMin": [
+        -1.482,
+        6.2135,
+        1.127
+      ],
+      "bboxMax": [
+        -1.441,
+        6.9535,
+        1.837
+      ],
+      "stepBack": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 5,
+      "nodeName": "左侧衣柜 · 近门扇",
+      "label": "左衣柜近门",
+      "axis": "Z",
+      "closedVal": 0.0,
+      "openVal": -89.0,
+      "mode": "manual",
+      "initOpen": 0.0,
+      "pivot": [
+        -0.67,
+        0.057,
+        0.57
+      ],
+      "bboxMin": [
+        -0.708,
+        0.0567,
+        0.548
+      ],
+      "bboxMax": [
+        -0.6304,
+        0.4372,
+        1.978
+      ],
+      "stepBack": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 6,
+      "nodeName": "左侧衣柜 · 近床扇",
+      "label": "左衣柜近床",
+      "axis": "Z",
+      "closedVal": 0.0,
+      "openVal": 89.0,
+      "mode": "manual",
+      "initOpen": 0.0,
+      "pivot": [
+        -0.67,
+        0.821,
+        0.57
+      ],
+      "bboxMin": [
+        -0.708,
+        0.4408,
+        0.548
+      ],
+      "bboxMax": [
+        -0.6304,
+        0.8212,
+        1.978
+      ],
+      "stepBack": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 7,
+      "nodeName": "右侧衣柜 · 近门扇",
+      "label": "右衣柜近门",
+      "axis": "Z",
+      "closedVal": 0.0,
+      "openVal": 89.0,
+      "mode": "manual",
+      "initOpen": 0.0,
+      "pivot": [
+        0.67,
+        0.057,
+        0.57
+      ],
+      "bboxMin": [
+        0.6304,
+        0.0567,
+        0.548
+      ],
+      "bboxMax": [
+        0.708,
+        0.4372,
+        1.978
+      ],
+      "stepBack": [
+        -1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 8,
+      "nodeName": "右侧衣柜 · 近床扇",
+      "label": "右衣柜近床",
+      "axis": "Z",
+      "closedVal": 0.0,
+      "openVal": -89.0,
+      "mode": "manual",
+      "initOpen": 0.0,
+      "pivot": [
+        0.67,
+        0.821,
+        0.57
+      ],
+      "bboxMin": [
+        0.6304,
+        0.4408,
+        0.548
+      ],
+      "bboxMax": [
+        0.708,
+        0.8212,
+        1.978
+      ],
+      "stepBack": [
+        -1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 9,
+      "nodeName": "1 号位 · 侧柜门",
+      "label": "1号床下柜",
+      "axis": "Z",
+      "closedVal": 0.0,
+      "openVal": 90.0,
+      "mode": "manual",
+      "initOpen": 0.0,
+      "pivot": [
+        -0.692,
+        2.7406,
+        0.0365
+      ],
+      "bboxMin": [
+        -0.725,
+        2.299,
+        0.0365
+      ],
+      "bboxMax": [
+        -0.692,
+        2.7394,
+        1.5835
+      ],
+      "stepBack": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 10,
+      "nodeName": "2 号位 · 侧柜门",
+      "label": "2号床下柜",
+      "axis": "Z",
+      "closedVal": 0.0,
+      "openVal": 90.0,
+      "mode": "manual",
+      "initOpen": 0.0,
+      "pivot": [
+        -0.692,
+        5.3256,
+        0.0365
+      ],
+      "bboxMin": [
+        -0.725,
+        4.884,
+        0.0365
+      ],
+      "bboxMax": [
+        -0.692,
+        5.3244,
+        1.5835
+      ],
+      "stepBack": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 11,
+      "nodeName": "3 号位 · 侧柜门",
+      "label": "3号床下柜",
+      "axis": "Z",
+      "closedVal": 0.0,
+      "openVal": -90.0,
+      "mode": "manual",
+      "initOpen": 0.0,
+      "pivot": [
+        0.692,
+        2.7406,
+        0.0365
+      ],
+      "bboxMin": [
+        0.692,
+        2.299,
+        0.0365
+      ],
+      "bboxMax": [
+        0.725,
+        2.7394,
+        1.5835
+      ],
+      "stepBack": [
+        -1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 12,
+      "nodeName": "4 号位 · 侧柜门",
+      "label": "4号床下柜",
+      "axis": "Z",
+      "closedVal": 0.0,
+      "openVal": -90.0,
+      "mode": "manual",
+      "initOpen": 0.0,
+      "pivot": [
+        0.692,
+        5.3256,
+        0.0365
+      ],
+      "bboxMin": [
+        0.692,
+        4.884,
+        0.0365
+      ],
+      "bboxMax": [
+        0.725,
+        5.3244,
+        1.5835
+      ],
+      "stepBack": [
+        -1.0,
+        0.0
+      ]
+    },
+    {
+      "id": 13,
+      "nodeName": "左梯 · 第1级上翻门",
+      "label": "左梯第1格",
+      "axis": "Y",
+      "closedVal": 0.0,
+      "openVal": -88.0,
+      "mode": "manual",
+      "initOpen": 0.0,
+      "pivot": [
+        -0.701,
+        3.1675,
+        0.313
+      ],
+      "bboxMin": [
+        -0.726,
+        2.921,
+        0.052
+      ],
+      "bboxMax": [
+        -0.701,
+        3.414,
+        0.312
+      ],
+      "stepBack": null
+    },
+    {
+      "id": 14,
+      "nodeName": "左梯 · 第2级上翻门",
+      "label": "左梯第2格",
+      "axis": "Y",
+      "closedVal": 0.0,
+      "openVal": -88.0,
+      "mode": "manual",
+      "initOpen": 0.0,
+      "pivot": [
+        -0.927,
+        3.1675,
+        0.616
+      ],
+      "bboxMin": [
+        -0.952,
+        2.921,
+        0.349
+      ],
+      "bboxMax": [
+        -0.927,
+        3.414,
+        0.615
+      ],
+      "stepBack": null
+    },
+    {
+      "id": 15,
+      "nodeName": "左梯 · 第3级上翻门",
+      "label": "左梯第3格",
+      "axis": "Y",
+      "closedVal": 0.0,
+      "openVal": -88.0,
+      "mode": "manual",
+      "initOpen": 0.0,
+      "pivot": [
+        -1.153,
+        3.1675,
+        0.919
+      ],
+      "bboxMin": [
+        -1.178,
+        2.921,
+        0.652
+      ],
+      "bboxMax": [
+        -1.153,
+        3.414,
+        0.918
+      ],
+      "stepBack": null
+    },
+    {
+      "id": 16,
+      "nodeName": "左梯 · 第4级上翻门",
+      "label": "左梯第4格",
+      "axis": "Y",
+      "closedVal": 0.0,
+      "openVal": -88.0,
+      "mode": "manual",
+      "initOpen": 0.0,
+      "pivot": [
+        -1.379,
+        3.1675,
+        1.222
+      ],
+      "bboxMin": [
+        -1.404,
+        2.921,
+        0.955
+      ],
+      "bboxMax": [
+        -1.379,
+        3.414,
+        1.221
+      ],
+      "stepBack": null
+    },
+    {
+      "id": 17,
+      "nodeName": "右梯 · 第1级上翻门",
+      "label": "右梯第1格",
+      "axis": "Y",
+      "closedVal": 0.0,
+      "openVal": 88.0,
+      "mode": "manual",
+      "initOpen": 0.0,
+      "pivot": [
+        0.701,
+        3.1675,
+        0.313
+      ],
+      "bboxMin": [
+        0.701,
+        2.921,
+        0.052
+      ],
+      "bboxMax": [
+        0.726,
+        3.414,
+        0.312
+      ],
+      "stepBack": null
+    },
+    {
+      "id": 18,
+      "nodeName": "右梯 · 第2级上翻门",
+      "label": "右梯第2格",
+      "axis": "Y",
+      "closedVal": 0.0,
+      "openVal": 88.0,
+      "mode": "manual",
+      "initOpen": 0.0,
+      "pivot": [
+        0.927,
+        3.1675,
+        0.616
+      ],
+      "bboxMin": [
+        0.927,
+        2.921,
+        0.349
+      ],
+      "bboxMax": [
+        0.952,
+        3.414,
+        0.615
+      ],
+      "stepBack": null
+    },
+    {
+      "id": 19,
+      "nodeName": "右梯 · 第3级上翻门",
+      "label": "右梯第3格",
+      "axis": "Y",
+      "closedVal": 0.0,
+      "openVal": 88.0,
+      "mode": "manual",
+      "initOpen": 0.0,
+      "pivot": [
+        1.153,
+        3.1675,
+        0.919
+      ],
+      "bboxMin": [
+        1.153,
+        2.921,
+        0.652
+      ],
+      "bboxMax": [
+        1.178,
+        3.414,
+        0.918
+      ],
+      "stepBack": null
+    },
+    {
+      "id": 20,
+      "nodeName": "右梯 · 第4级上翻门",
+      "label": "右梯第4格",
+      "axis": "Y",
+      "closedVal": 0.0,
+      "openVal": 88.0,
+      "mode": "manual",
+      "initOpen": 0.0,
+      "pivot": [
+        1.379,
+        3.1675,
+        1.222
+      ],
+      "bboxMin": [
+        1.379,
+        2.921,
+        0.955
+      ],
+      "bboxMax": [
+        1.404,
+        3.414,
+        1.221
+      ],
+      "stepBack": null
+    }
+  ],
+  "chair1": {
+    "label": "1号书桌椅",
+    "bboxMin": [
+      -0.903,
+      1.49,
+      0.0
+    ],
+    "bboxMax": [
+      -0.241,
+      2.068,
+      0.945
+    ],
+    "seatPos": [
+      -0.635,
+      1.745,
+      1.185
+    ],
+    "seatYaw": -1.5708,
+    "seatPitch": -0.22,
+    "standPos": [
+      -0.08,
+      1.76,
+      1.5
+    ]
+  },
+  "stairs": [
+    {
+      "side": -1,
+      "entryXMin": -0.76,
+      "entryXMax": -0.44,
+      "yMin": 2.92,
+      "yMax": 3.41,
+      "xStart": -0.58,
+      "xTop": -1.36,
+      "zFloor": 1.5,
+      "zTop": 2.24
+    },
+    {
+      "side": 1,
+      "entryXMin": 0.44,
+      "entryXMax": 0.76,
+      "yMin": 2.92,
+      "yMax": 3.41,
+      "xStart": 0.58,
+      "xTop": 1.36,
+      "zFloor": 1.5,
+      "zTop": 2.24
+    }
+  ],
+  "bunks": [
+    {
+      "side": -1,
+      "xMin": -1.46,
+      "xMax": -0.84,
+      "yMin": 1.02,
+      "yMax": 5.32,
+      "zEye": 2.15
+    },
+    {
+      "side": 1,
+      "xMin": 0.84,
+      "xMax": 1.46,
+      "yMin": 1.02,
+      "yMax": 5.32,
+      "zEye": 2.15
+    }
+  ],
+  "mirrors": {
+    "planeX": -1.4435,
+    "centerY": 6.5835,
+    "centerZ": 1.482,
+    "doorId": 4
+  }
+}
